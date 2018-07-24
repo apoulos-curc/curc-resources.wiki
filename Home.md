@@ -4,6 +4,6 @@ I made this repository so that we have a centralized location for all resources 
 
 Please see below to find the resource you're looking for. 
 
-[Financial]
+[[Financial|internal-Financial]]
 
-[Regulatory]
+[[Regulatory|internal-Regulatory]]
