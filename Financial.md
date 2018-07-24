@@ -1,5 +1,3 @@
-//TODO Write financial guidelines. 
-
 Table of contents:
 
 [[Introduction|Financial-Introduction]]
