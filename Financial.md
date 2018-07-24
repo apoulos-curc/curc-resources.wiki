@@ -9,3 +9,7 @@ Table of contents:
 [[Invoicing|Invoicing]]
 
 [[Receiving Payments|Receiving Payments]]
+
+[[Reconciling|Reconciling]]
+
+[[Study Close-out|Financial-Closure]]
